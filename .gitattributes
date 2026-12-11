@@ -1,0 +1,2 @@
+# AutoCAD 脚本保持原始换行，禁止 Git 转换
+*.lsp -text
